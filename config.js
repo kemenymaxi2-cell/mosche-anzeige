@@ -174,13 +174,12 @@ window.CONFIG = {
     // den nächsten Freitag mit der neuen Uhrzeit. Es kann mehrere Einträge geben.
     // Nur ändern, was sich ändert – fehlt uhrzeitSommer, bleibt die bisherige.
     aenderungen: [
-      { sichtbarAb: "2026-10-30 13:15", uhrzeitWinter: "13:15" },   // ab 6.11. um 13:15
     ],
   },
 
   // Die bildschirmfüllende Jumu'ah-Sonderansicht.
   JUMUAH_ANSICHT: {
-    aktiv: true,
+    aktiv: false,   // false = Jumu'ah-Ansicht ausgeschaltet (true = wieder einschalten)
 
     // An welchen Tagen und zu welchen Uhrzeiten soll sie erscheinen?
     // wochentag: 0 = Sonntag, 1 = Montag, … 4 = Donnerstag, 5 = Freitag
