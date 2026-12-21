@@ -1,14 +1,7 @@
 /* Automatisch erzeugt – nicht von Hand bearbeiten, sondern gebetszeiten.json
    ändern bzw. tools/csv_zu_json.py oder tools/diyanet_laden.py ausführen. */
 window.GEBETSZEITEN = {
-  "_quelle": "Diyanet (Ort 10438 MARKTOBERDORF), zuletzt abgerufen am 2026-12-14",
-  "2026-12-07": {"fajr": "06:00", "shuruq": "07:45", "dhuhr": "12:14", "asr": "14:12", "maghrib": "16:33", "isha": "18:06"},
-  "2026-12-08": {"fajr": "06:01", "shuruq": "07:46", "dhuhr": "12:14", "asr": "14:12", "maghrib": "16:32", "isha": "18:05"},
-  "2026-12-09": {"fajr": "06:01", "shuruq": "07:47", "dhuhr": "12:15", "asr": "14:12", "maghrib": "16:32", "isha": "18:05"},
-  "2026-12-10": {"fajr": "06:02", "shuruq": "07:48", "dhuhr": "12:15", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
-  "2026-12-11": {"fajr": "06:03", "shuruq": "07:49", "dhuhr": "12:16", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
-  "2026-12-12": {"fajr": "06:04", "shuruq": "07:50", "dhuhr": "12:16", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
-  "2026-12-13": {"fajr": "06:05", "shuruq": "07:51", "dhuhr": "12:16", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
+  "_quelle": "Diyanet (Ort 10438 MARKTOBERDORF), zuletzt abgerufen am 2026-12-21",
   "2026-12-14": {"fajr": "06:06", "shuruq": "07:52", "dhuhr": "12:17", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
   "2026-12-15": {"fajr": "06:06", "shuruq": "07:52", "dhuhr": "12:17", "asr": "14:12", "maghrib": "16:32", "isha": "18:06"},
   "2026-12-16": {"fajr": "06:07", "shuruq": "07:53", "dhuhr": "12:18", "asr": "14:13", "maghrib": "16:33", "isha": "18:06"},
@@ -39,5 +32,11 @@ window.GEBETSZEITEN = {
   "2027-01-10": {"fajr": "06:13", "shuruq": "07:58", "dhuhr": "12:30", "asr": "14:30", "maghrib": "16:52", "isha": "18:24"},
   "2027-01-11": {"fajr": "06:13", "shuruq": "07:57", "dhuhr": "12:30", "asr": "14:31", "maghrib": "16:53", "isha": "18:25"},
   "2027-01-12": {"fajr": "06:13", "shuruq": "07:57", "dhuhr": "12:31", "asr": "14:32", "maghrib": "16:54", "isha": "18:26"},
-  "2027-01-13": {"fajr": "06:12", "shuruq": "07:56", "dhuhr": "12:31", "asr": "14:34", "maghrib": "16:56", "isha": "18:27"}
+  "2027-01-13": {"fajr": "06:12", "shuruq": "07:56", "dhuhr": "12:31", "asr": "14:34", "maghrib": "16:56", "isha": "18:27"},
+  "2027-01-14": {"fajr": "06:12", "shuruq": "07:56", "dhuhr": "12:31", "asr": "14:35", "maghrib": "16:57", "isha": "18:28"},
+  "2027-01-15": {"fajr": "06:12", "shuruq": "07:55", "dhuhr": "12:32", "asr": "14:36", "maghrib": "16:58", "isha": "18:30"},
+  "2027-01-16": {"fajr": "06:11", "shuruq": "07:54", "dhuhr": "12:32", "asr": "14:37", "maghrib": "17:00", "isha": "18:31"},
+  "2027-01-17": {"fajr": "06:11", "shuruq": "07:54", "dhuhr": "12:32", "asr": "14:38", "maghrib": "17:01", "isha": "18:32"},
+  "2027-01-18": {"fajr": "06:10", "shuruq": "07:53", "dhuhr": "12:33", "asr": "14:39", "maghrib": "17:02", "isha": "18:33"},
+  "2027-01-19": {"fajr": "06:10", "shuruq": "07:52", "dhuhr": "12:33", "asr": "14:41", "maghrib": "17:04", "isha": "18:34"}
 };
